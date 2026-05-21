@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(tree \"C:\\\\Project\\\\Max-claude\\\\max-claude\" /F /L 3 | Where-Object { $_ -notmatch \"node_modules|\\\\.next\" })",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Project\\\\Max-claude\\\\max-claude\" | Where-Object { $_.PSIsContainer -and $_.Name -notmatch \"node_modules|\\\\.next|\\\\.git\" } | Select-Object Name)",
+      "Bash(npx ctx7 *)",
+      "Bash(npm install *)",
+      "Bash(ctx7 *)",
+      "Bash(bun *)",
+      "PowerShell(npx ctx7 setup)",
+      "PowerShell(bunx ctx7 setup)",
+      "PowerShell(bunx ctx7 setup --claude 2>&1)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(claude mcp *)",
+      "Bash(claude mcp *)",
+      "Bash(npx *)",
+      "PowerShell(npx -y @upstash/context7-mcp@latest --version)",
+      "mcp__context7-bun__resolve-library-id",
+      "mcp__context7-bun__query-docs"
+    ]
+  }
+}
